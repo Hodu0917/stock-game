@@ -1,1 +1,1 @@
-INSERT INTO users (id, username, balance, turn) VALUES (1, 'maru', 100000, 1);
+INSERT INTO users (id, username, balance, turn, skip_count) VALUES (1, 'maru', 100000, 1, 0);

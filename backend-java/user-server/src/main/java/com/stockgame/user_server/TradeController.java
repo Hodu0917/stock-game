@@ -25,7 +25,7 @@ public class TradeController {
     private int getCurrentStockPrice(String stockCode, int turn) {
         try {
             RestTemplate restTemplate = new RestTemplate();
-            String pythonUrl = "https://my-java-api.onrender.com" + turn;
+            String pythonUrl = "http://localhost:8000/prices?turn=" + turn;
             Map<String, Object> response = restTemplate.getForObject(pythonUrl, Map.class);
             List<Map<String, Object>> stocks = (List<Map<String, Object>>) response.get("stocks");
 
